@@ -4,6 +4,18 @@
 
 BorderFlow 是香港城市大学的数据库应用课程项目。旅客端展示官方等候等级、交通接驳与历史客流。需要登录的运营端提供演示旅客记录、车辆配额预约、排队模拟和 MySQL 执行计划。
 
+## 展示版与个人贡献
+
+这是 CityU DSC5003 小组项目 BorderFlow 的展示版。[小组原仓库](https://github.com/LeoH10462/hk-check-point-dashboard)保留团队项目历史。
+
+- 修复预约截止与资格检查、口岸数据导入和香港时区问题，并区分「缺报」与官方记录的「0 人次」。
+- 为模拟客流加上清楚的标识，翻译预约状态，并按预约时间禁用当前不能执行的操作。
+- 补充 Docker 自动测试，覆盖官方数据导入、MySQL 执行计划和 200 请求预约测试。
+
+[查看我的贡献 PR](https://github.com/LeoH10462/hk-check-point-dashboard/pull/1) · [查看自动测试记录](https://github.com/wh1720184836-oss/hk-check-point-dashboard/actions) · [代码检查与课程对应](docs/code-review.zh-CN.md)
+
+下方截图可直接预览界面。想实际操作，可按本文的 Docker 步骤运行。
+
 ## 界面预览
 
 ### 旅客端

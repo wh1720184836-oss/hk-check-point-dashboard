@@ -4,6 +4,18 @@
 
 BorderFlow is a CityU database application project. The traveller dashboard shows official checkpoint wait categories, transport connections and historical passenger traffic. The password-protected operations dashboard adds demo traveller records, vehicle quota bookings, queue simulations and MySQL execution plans.
 
+## Showcase and contributions
+
+This fork presents my contributions to BorderFlow, a CityU DSC5003 group project. The original group repository is [LeoH10462/hk-check-point-dashboard](https://github.com/LeoH10462/hk-check-point-dashboard).
+
+- Fixed booking eligibility, traffic import edge cases and Hong Kong timestamps. Missing official figures remain distinguishable from reported zeroes.
+- Clarified which traffic is simulated and added localized booking statuses and time-aware controls.
+- Added Docker integration checks for official data import, MySQL execution plans and a 200-request booking scenario.
+
+[My contribution PR](https://github.com/LeoH10462/hk-check-point-dashboard/pull/1) · [GitHub Actions test history](https://github.com/wh1720184836-oss/hk-check-point-dashboard/actions) · [Code review and course mapping](docs/code-review.zh-CN.md)
+
+The dashboard screenshots below preview the app. For an interactive demo, follow the Docker setup steps in this README.
+
 ## Dashboard previews
 
 ### Traveller dashboard
